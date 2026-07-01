@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vtnine Crypto Wallet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-box" class="container">
+        <h1>vtnine Wallet</h1>
+        <form id="login-form">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Usuário" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Senha" required>
+            </div>
+            <button type="submit" class="btn-login">Entrar</button>
+            <p id="login-error" class="error-msg"></p>
+        </form>
+    </div>
+
+    <div id="wallet-box" class="container" style="display: none;">
+        <h1>vtnine Dashboard</h1>
+        
+        <div class="balance-card">
+            <p class="balance-title">Seu Saldo Estimado</p>
+            <h2 id="total-balance">R$ 0,00</h2>
+            <span class="btc-amount">0.0523 BTC</span>
+        </div>
+
+        <div class="crypto-list">
+            <div class="crypto-row">
+                <span class="crypto-name">Bitcoin (BTC):</span>
+                <span id="btc-price" class="crypto-price">Carregando...</span>
+            </div>
+            <div class="crypto-row">
+                <span class="crypto-name">Ethereum (ETH):</span>
+                <span id="eth-price" class="crypto-price">Carregando...</span>
+            </div>
+            <div class="crypto-row">
+                <span class="crypto-name">Solana (SOL):</span>
+                <span id="sol-price" class="crypto-price">Carregando...</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
